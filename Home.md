@@ -9,3 +9,5 @@ Supprimer la release, supprimer également le tag (il faut cliquer sur le nom du
 
 
 Dans tous les cas, Etalab détectera le changement/création de version automatiquement (pas instantané)
+
+## Data.gouv: upload d'un jeu de données
